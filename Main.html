@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Main.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap">
+    <title>Macbook用ソフトウェアダウンロード、Macbookアプリストア</title>
+</head>
+
+<body>
+    <div class="main">
+        <!-- Navbar -->
+        <div class="header">
+            <div class="header__logo--one"></div>
+            <div class="header__search">
+                <svg xmlns="http://www.w3.org/2000/svg" min-width="14" height="14" fill="currentColor"
+                    class="bi bi-search" viewBox="0 0 16 16">
+                    <path
+                        d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+                </svg>
+                <input class="header__search--input" type="search" placeholder="検索キーワードを入力">
+            </div>
+            <div class="navbar__ul">
+                <ul class="header__ul">
+                    <li class="header__ul--content"><a class="header__ul--link" href="#">フォーラム</a></li>
+                    <li class="header__ul--content"><a class="header__ul--link" href="#">ニュース</a></li>
+                    <li class="header__ul--content"><a class="header__ul--link" href="#">iMacショップ</a></li>
+                    <li class="header__ul--content"><a class="header__ul--link" href="#">ローラレザー</a></li>
+                </ul>
+            </div>
+            <div class="header__logo--two"></div>
+        </div>
+        <!-- Slidebar -->
+        <div class="slidebar">
+            <div class="slidebar__apple">
+                <a class="slidebar__apple--link" href=""><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        fill="currentColor" class="bi bi-apple" viewBox="0 0 16 16">
+                        <path
+                            d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516.024.034 1.52.087 2.475-1.258.955-1.345.762-2.391.728-2.43Zm3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422.212-2.189 1.675-2.789 1.698-2.854.023-.065-.597-.79-1.254-1.157a3.692 3.692 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56.244.729.625 1.924 1.273 2.796.576.984 1.34 1.667 1.659 1.899.319.232 1.219.386 1.843.067.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758.347-.79.505-1.217.473-1.282Z" />
+                        <path
+                            d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516.024.034 1.52.087 2.475-1.258.955-1.345.762-2.391.728-2.43Zm3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422.212-2.189 1.675-2.789 1.698-2.854.023-.065-.597-.79-1.254-1.157a3.692 3.692 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56.244.729.625 1.924 1.273 2.796.576.984 1.34 1.667 1.659 1.899.319.232 1.219.386 1.843.067.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758.347-.79.505-1.217.473-1.282Z" />
+                    </svg></a>
+                <span class="slidebar__apple__content"><a class="slidebar__apple__content--link" href="#">ソフトウェア</a></span>
+            </div>
+            <ul class="slidebar__ul">
+                <li class="slidebar__ul--content"><a class="slidebar__ul--link" href="#">M1対応アプリ</a></li>
+                <li class="slidebar__ul--content"><a class="slidebar__ul--link" href="#">オフィス</a></li>
+                <li class="slidebar__ul--content"><a class="slidebar__ul--link" href="#">グラフィック</a></li>
+                <li class="slidebar__ul--content"><a class="slidebar__ul--link" href="#">動画編集</a></li>
+                <li class="slidebar__ul--content"><a class="slidebar__ul--link" href="#">開発者向け</a></li>
+                <li class="slidebar__ul--content"><a class="slidebar__ul--link" href="#">エンターテイメント</a></li>
+            </ul>
+            <div class="slidebar__game">
+                <a class="slidebar__game--link" href=""><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        fill="currentColor" class="bi bi-controller slidebar__game--svg" viewBox="0 0 16 16">
+                        <path
+                            d="M11.5 6.027a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0m-1.5 1.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1m2.5-.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0m-1.5 1.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1m-6.5-3h1v1h1v1h-1v1h-1v-1h-1v-1h1v-1" />
+                        <path
+                            d="M3.051 3.26a.5.5 0 0 1 .354-.613l1.932-.518a.5.5 0 0 1 .62.39c.655-.079 1.35-.117 2.043-.117.72 0 1.443.041 2.12.126a.5.5 0 0 1 .622-.399l1.932.518a.5.5 0 0 1 .306.729c.14.09.266.19.373.297.408.408.78 1.05 1.095 1.772.32.733.599 1.591.805 2.466.206.875.34 1.78.364 2.606.024.816-.059 1.602-.328 2.21a1.42 1.42 0 0 1-1.445.83c-.636-.067-1.115-.394-1.513-.773-.245-.232-.496-.526-.739-.808-.126-.148-.25-.292-.368-.423-.728-.804-1.597-1.527-3.224-1.527-1.627 0-2.496.723-3.224 1.527-.119.131-.242.275-.368.423-.243.282-.494.575-.739.808-.398.38-.877.706-1.513.773a1.42 1.42 0 0 1-1.445-.83c-.27-.608-.352-1.395-.329-2.21.024-.826.16-1.73.365-2.606.206-.875.486-1.733.805-2.466.315-.722.687-1.364 1.094-1.772a2.34 2.34 0 0 1 .433-.335.504.504 0 0 1-.028-.079zm2.036.412c-.877.185-1.469.443-1.733.708-.276.276-.587.783-.885 1.465a13.748 13.748 0 0 0-.748 2.295 12.351 12.351 0 0 0-.339 2.406c-.022.755.062 1.368.243 1.776a.42.42 0 0 0 .426.24c.327-.034.61-.199.929-.502.212-.202.4-.423.615-.674.133-.156.276-.323.44-.504C4.861 9.969 5.978 9.027 8 9.027s3.139.942 3.965 1.855c.164.181.307.348.44.504.214.251.403.472.615.674.318.303.601.468.929.503a.42.42 0 0 0 .426-.241c.18-.408.265-1.02.243-1.776a12.354 12.354 0 0 0-.339-2.406 13.753 13.753 0 0 0-.748-2.295c-.298-.682-.61-1.19-.885-1.465-.264-.265-.856-.523-1.733-.708-.85-.179-1.877-.27-2.913-.27-1.036 0-2.063.091-2.913.27z" />
+                    </svg></a>
+                <span class="slidebar__game--logo"><a class="slidebar__game--logolink" href="#">ゲーム</a></span>
+            </div>
+            <div class="slidebar__img"></div>
+        </div>
+        <!-- Content -->
+        <div class="content">
+            <div class="content__intro">
+                <div class="content__intro--one">
+                    <div class="content__intro--text">
+                        <h1>「Anywhere」を有効にする、破損エラーや開けない問題を修正 by developer</h1>
+                        <p style="margin-top: 10px; color: #dcdbf1;">サードパーティ製アプリをインストールする際のヒント</p>
+                    </div>
+                </div>
+                <div class="content__intro--two">
+                    <div class="content__intro--text" style="color: black;">
+                        <h2>初心者向けガイド</h2>
+                        <p style="margin-top: 5px;"><a href="#"
+                                style="text-decoration: none; color: #5467e7; font-size:small;">詳しくはこちら</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="content__update">
+                <h2>最新アップデート</h2>
+                <p><a href="#" style="text-decoration: none; color: #5467e7; font-size:large;">すべて</a></p>
+            </div>
+            <div class="content__app">
+                <div class="content__app--outlook">
+                    <div class="picture">
+                        <img src="/img/last-update/outlook.png" alt="Outlook アイコン" style="width: 60px; height: 60px;">
+                    </div>
+                    <div class="text">
+                        <h4 class="text__tilte"><a class="text__tilte--link" href="#">Microsoft Outlook 2019 v16.25</a>
+                        </h4>
+                        <p class="text__explain">メール管理ソフト</p>
+                    </div>
+                    <div class="btn">
+                        <button class="button" type="button">詳細</button>
+                        <p class="text__explain">無料</p>
+                    </div>
+                </div>
+                <div class="content__app--outlook">
+                    <div class="picture">
+                        <img src="/img/last-update/Microsoft PowerPoint 2019 v16.52.png" alt="PowerPoint アイコン"
+                            style="width: 60px; height: 60px;">
+                    </div>
+                    <div class="text">
+                        <h4 class="text__tilte"><a class="text__tilte--link" href="#">PowerPoint 2019 v16.25</a>
+                            </h3>
+                            <p class="text__explain">オフィスソフト</p>
+                    </div>
+                    <div class="btn">
+                        <button class="button" type="button">詳細</button>
+                        <p class="text__explain">無料</p>
+                    </div>
+                </div>
+                <div class="content__app--outlook">
+                    <div class="picture">
+                        <img src="/img/last-update/Microsoft Excel 2019 v16.52.png" alt="Excel アイコン"
+                            style="width: 60px; height: 60px;">
+                    </div>
+                    <div class="text">
+                        <h4 class="text__tilte"><a class="text__tilte--link" href="#">Microsoft Excel 2019 v16.25</a>
+                        </h4>
+                        <p class="text__explain">オフィスソフト</p>
+                    </div>
+                    <div class="btn">
+                        <button class="button" type="button">詳細</button>
+                        <p class="text__explain">無料</p>
+                    </div>
+                </div>
+                <div class="content__app--outlook">
+                    <div class="picture">
+                        <img src="/img/last-update/Microsoft Word 2019 v16.52.png" alt="Word アイコン"
+                            style="width: 60px; height: 60px;">
+                    </div>
+                    <div class="text">
+                        <h4 class="text__tilte"><a class="text__tilte--link" href="#">Microsoft Word 2019 v16.25</a>
+                        </h4>
+                        <p class="text__explain">オフィスソフト</p>
+                    </div>
+                    <div class="btn">
+                        <button class="button" type="button">詳細</button>
+                        <p class="text__explain">無料</p>
+                    </div>
+                </div>
+                <div class="content__app--outlook">
+                    <div class="picture">
+                        <img src="/img/last-update/Sketch v75.png" alt="Sketch アイコン" style="width: 60px; height: 60px;">
+                    </div>
+                    <div class="text">
+                        <h4 class="text__tilte"><a class="text__tilte--link" href="#">Sketch v75</a>
+                            </h3>
+                            <p class="text__explain">UX/UIデザインツール</p>
+                    </div>
+                    <div class="btn">
+                        <button class="button" type="button">詳細</button>
+                        <p class="text__explain">無料</p>
+                    </div>
+                </div>
+                <div class="content__app--outlook">
+                    <div class="picture">
+                        <img src="/img/last-update/Microsoft Office v16.52.png" alt="Office アイコン"
+                            style="width: 60px; height: 60px;">
+                    </div>
+                    <div class="text">
+                        <h4 class="text__tilte"><a class="text__tilte--link" href="#">Microsoft Office v16.25</a>
+                        </h4>
+                        <p class="text__explain">メール管理ソフト</p>
+                    </div>
+                    <div class="btn">
+                        <button class="button" type="button">詳細</button>
+                        <p class="text__explain">無料</p>
+                    </div>
+                </div>
+                <div class="content__app--outlook">
+                    <div class="picture">
+                        <img src="/img/last-update/iA Writer v5.6.13.png" alt="iA Writer アイコン" style="width: 60px; height: 60px;">
+                    </div>
+                    <div class="text">
+                        <h4 class="text__tilte"><a class="text__tilte--link" href="#">iA Writer v5.6.13</a>
+                        </h4>
+                        <p class="text__explain">執筆に集中</p>
+                    </div>
+                    <div class="btn">
+                        <button class="button" type="button">詳細</button>
+                        <p class="text__explain">無料</p>
+                    </div>
+                </div>
+                <div class="content__app--outlook">
+                    <div class="picture">
+                        <img src="/img/last-update/Transmit v5.7.5.png" alt="Transmit アイコン" style="width: 60px; height: 60px;">
+                    </div>
+                    <div class="text">
+                        <h4 class="text__tilte"><a class="text__tilte--link" href="#">Transmit v5.7.5</a>
+                            </h3>
+                            <p class="text__explain">macOSファイル転送アプリ</p>
+                    </div>
+                    <div class="btn">
+                        <button class="button" type="button">詳細</button>
+                        <p class="text__explain">無料</p>
+                    </div>
+                </div>
+                <div class="content__app--outlook">
+                    <div class="picture">
+                        <img src="/img/last-update/Downie v4.4.3.png" alt="Downie アイコン" style="width: 60px; height: 60px;">
+                    </div>
+                    <div class="text">
+                        <h4 class="text__tilte"><a class="text__tilte--link" href="#">Downie v4.4</a>
+                        </h4>
+                        <p class="text__explain">ダウンロード支援</p>
+                    </div>
+                    <div class="btn">
+                        <button class="button" type="button">詳細</button>
+                        <p class="text__explain">無料</p>
+                    </div>
+                </div>
+            </div>
+            <div class="content__popular">
+                <div class="content__popular--macos">
+                    <div class="content__update" style="padding: 0;">
+                        <h2>macOSで人気</h2>
+                        <p><a href="#" style="text-decoration: none; color: #5467e7; font-size:large;">すべて</a></p>
+                    </div>
+                    <div class="content__popular--macosApp">
+                        <div class="macosApp__Things">
+                            <div class="macosApp__Things--Item1">
+                                <div class="Things__image">
+                                    <img src="/img/popular/Things v3.14.1.png" alt="Things アイコン"
+                                        style="width: 60px; height: 60px;">
+                                </div>
+                                <div class="btn">
+                                    <button class="button" type="button">詳細</button>
+                                    <p class="text__explain">無料</p>
+                                </div>
+                            </div>
+                            <div class="macosApp__Things--Item2">
+                                <h4 style="margin-top: 5px;"><a href="#" class="text__tilte--link">Things v3.14.1</a>
+                                </h4>
+                                <p class="text__explain">タスク管理</p>
+                            </div>
+                            <div class="macosApp__Things--Item3">
+                                <p class="text__explain">更新日: <span style="color: black;">2021/08/11</span></p>
+                                <p class="text__explain">ダウンロード数: <span style="color: black;">1716</span></p>
+                                <p class="text__explain">サイズ: <span style="color: black;">1.8GB</span></p>
+                                <p class="text__explain">対応OS: <span style="color: black;">macOS</span></p>
+                            </div>
+                        </div>
+                        <div class="macosApp__Finals">
+                            <div class="macosApp__Things--Item1">
+                                <div class="Things__image">
+                                    <img src="/img/popular/Final Cut Pro X v10.5.4.png" alt="Final Cut Pro アイコン"
+                                        style="width: 60px; height: 60px;">
+                                </div>
+                                <div class="btn">
+                                    <button class="button" type="button">詳細</button>
+                                    <p class="text__explain">無料</p>
+                                </div>
+                            </div>
+                            <div class="macosApp__Things--Item2">
+                                <h4 style="margin-top: 5px;"><a href="#" class="text__tilte--link">Final Cut Pro X
+                                        v10.5.4</a></h4>
+                                <p class="text__explain">動画編集ソフト</p>
+                            </div>
+                            <div class="macosApp__Things--Item3">
+                                <p class="text__explain">更新日: <span style="color: black;">2021/07/12</span></p>
+                                <p class="text__explain">ダウンロード数: <span style="color: black;">767</span></p>
+                                <p class="text__explain">サイズ: <span style="color: black;">3.2GB</span></p>
+                                <p class="text__explain">対応OS: <span style="color: black;">macOS</span></p>
+                            </div>
+                        </div>
+                        <div class="macosApp__Clean">
+                            <div class="macosApp__Things--Item1">
+                                <div class="Things__image">
+                                    <img src="/img/popular/CleanMyMac X v4.8.4.png" alt="CleanMyMac アイコン"
+                                        style="width: 60px; height: 60px;">
+                                </div>
+                                <div class="btn">
+                                    <button class="button" type="button">詳細</button>
+                                    <p class="text__explain">無料</p>
+                                </div>
+                            </div>
+                            <div class="macosApp__Things--Item2">
+                                <h4 style="margin-top: 5px;"><a href="#" class="text__tilte--link">CleanMyMac X
+                                        v4.8.4</a></h4>
+                                <p class="text__explain">クリーニングソフト</p>
+                            </div>
+                            <div class="macosApp__Things--Item3">
+                                <p class="text__explain">更新日: <span style="color: black;">2021/06/08</span></p>
+                                <p class="text__explain">ダウンロード数: <span style="color: black;">1548</span></p>
+                                <p class="text__explain">サイズ: <span style="color: black;">64MB</span></p>
+                                <p class="text__explain">対応OS: <span style="color: black;">macOS</span></p>
+                            </div>
+                        </div>
+                        <div class="macosApp__Archiever">
+                            <div class="macosApp__Things--Item1">
+                                <div class="Things__image">
+                                    <img src="/img/popular/Archiver v4.0.png" alt="Archiver アイコン" style="width: 60px; height: 60px;">
+                                </div>
+                                <div class="btn">
+                                    <button class="button" type="button">詳細</button>
+                                    <p class="text__explain">無料</p>
+                                </div>
+                            </div>
+                            <div class="macosApp__Things--Item2">
+                                <h4 style="margin-top: 5px;"><a href="#" class="text__tilte--link">Archiever v4.0</a>
+                                </h4>
+                                <p class="text__explain">圧縮・解凍ソフト</p>
+                            </div>
+                            <div class="macosApp__Things--Item3">
+                                <p class="text__explain">更新日: <span style="color: black;">2021/08/01</span></p>
+                                <p class="text__explain">ダウンロード数: <span style="color: black;">539</span></p>
+                                <p class="text__explain">サイズ: <span style="color: black;">19MB</span></p>
+                                <p class="text__explain">対応OS: <span style="color: black;">macOS</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="content__popular--use">
+                    <div class="content__update" >
+                        <h2>使い方ガイド</h2>
+                        <p><a href="#" style="text-decoration: none; color: #5467e7; font-size:large;">すべて</a></p>
+                    </div>
+                    <div class="content__popular--more">
+                        <div class="content__popular--img">
+                            <div class="content__popular--text">
+                                <h2>ヒントと経験</h2>
+                                <p class="text__explain" style="font-size: x-small;">その他にも多数の情報があなたを待っています
+                                </p>
+                            </div>
+                        </div>
+                        <div class="content__update">
+                            <h2>動画編集アプリ</h2>
+                            <p><a href="#" style="text-decoration: none; color: #5467e7; font-size:large;">すべて</a>
+                            </p>
+                        </div>
+                        <div class="content__popular--apps">
+                            <div class="content__app--outlook">
+                                <div class="picture">
+                                    <img src="/img/OIP.jpg" alt="Compressor アイコン" style="width: 60px; height: 60px;">
+                                </div>
+                                <div class="text">
+                                    <h4 class="text__tilte"><a class="text__tilte--link" href="#">Compressor v4.5.4</a>
+                                    </h4>
+                                    <p class="text__explain">メディアのエンコードと変換</p>
+                                </div>
+                                <div class="btn">
+                                    <button class="button" type="button">詳細</button>
+                                    <p class="text__explain">無料</p>
+                                </div>
+                            </div>
+                            <div class="content__app--outlook">
+                                <div class="picture">
+                                    <img src="/img/download.jpg" alt="Motion アイコン" style="width: 60px; height: 60px;">
+                                </div>
+                                <div class="text">
+                                    <h4 class="text__tilte"><a class="text__tilte--link" href="#">Motion v5.5.3</a>
+                                    </h4>
+                                    <p class="text__explain">動画エフェクト作成ソフト</p>
+                                </div>
+                                <div class="btn">
+                                    <button class="button" type="button">詳細</button>
+                                    <p class="text__explain">無料</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="content__update" style="padding: 10px 20px;">
+                <h2>ソフトウェアエラーまとめ</h2>
+                <p><a href="#" style="text-decoration: none; color: #5467e7; font-size:large;">すべて</a></p>
+            </div>
+            <div class="content__error">
+                <div class="content__error--one">
+                    <div>
+                        <img class="content__error--img" src="/img/err1.png" alt="エラー画像1">
+                    </div>
+                    <div class="content__error--text">
+                        <h3>Adobe CCインストーラーのエラーまとめ</h3>
+                        <p class="text__explain">インストールガイド</p>
+                    </div>
+                </div>
+                <div class="content__error--two">
+                    <div>
+                        <img class="content__error--img" src="/img/err2.jpg" alt="エラー画像2">
+                    </div>
+                    <div class="content__error--text">
+                        <h3>「Anywhere」を有効にする、破損エラー...開発元未確認の修正</h3>
+                        <p class="text__explain">インストールガイド</p>
+                    </div>
+                </div>
+                <div class="content__error--three">
+                    <div>
+                        <img class="content__error--img" src="/img/err3.png" alt="エラー画像3">
+                    </div>
+                    <div class="content__error--text">
+                        <h3>インストール済みアプリのアンインストール方法</h3>
+                        <p class="text__explain">インストールガイド</p>
+                    </div>
+                </div>
+            </div>
+            <div class="content__update" style="padding: 10px 20px;">
+                <h2>新着ゲーム</h2>
+                <p><a href="#" style="text-decoration: none; color: #5467e7; font-size:large;">すべて</a></p>
+            </div>
+            <div class="game">
+                <div class="game__big--metro">
+                    <div class="btn">
+                        <button class="button game__button" type="button">アクション</button>
+                    </div>
+                    <div class="game__metro--text">
+                        <h1 class="metro__text metro__text--link"><a class="metro__text--link" href="#">メトロ エクソダス - 希望を求める旅</a></h1>
+                    </div>
+                    <div class="game__metro--download">
+                        <div class="download">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-download download__logo" viewBox="0 0 16 16">
+                                <path
+                                    d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5" />
+                                <path
+                                    d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z" />
+                            </svg>
+                            <p style="color: rgb(129, 126, 126);">45ダウンロード</p>
+                        </div>
+                        <div class="btn">
+                            <button class="button" type="button" style="width: 110px;">詳細</button>
+                            <p class="text__explain">無料</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="game__big--threegame">
+                    <div class="game__angrybird">
+                        <div>
+                            <img src="/img/new-game/Angry Birds Reloaded v1.1.png" alt="Angry Birds アイコン"
+                                style="width: 100%; height: 100%; border-radius: 10px;">
+                        </div>
+                        <div class="game__angrybird--content">
+                            <div class="btn game__btn">
+                                <button class="button game__button" type="button">アップルアーケード</button>
+                            </div>
+                            <div class="game__tilte">
+                                <h3><a href="#" class="text__tilte--link">Angry Birds Reloaded v1.1</a></h3>
+                            </div>
+                            <div class="game__text">
+                                <div class="download">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-download download__logo" viewBox="0 0 16 16">
+                                        <path
+                                            d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5" />
+                                        <path
+                                            d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z" />
+                                    </svg>
+                                    <p style="color: rgb(129, 126, 126);">45ダウンロード</p>
+                                </div>
+                                <div class="btn game__angrybird--btn">
+                                    <button class="button" type="button">詳細</button>
+                                    <p class="text__explain">無料</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="game__simulation">
+                        <div>
+                            <img src="/img/new-game/The Sims 4 v1.47.49.1020.jpg" alt="The Sims 4 アイコン"
+                                style="width: 100%; height: 100%; border-radius: 10px;">
+                        </div>
+                        <div class="game__angrybird--content">
+                            <div class="btn game__btn">
+                                <button class="button game__button" type="button">アップルアーケード</button>
+                            </div>
+                            <div class="game__tilte">
+                                <h3><a href="#" class="text__tilte--link">Simulation</a></h3>
+                            </div>
+                            <div class="game__text">
+                                <div class="download">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-download download__logo" viewBox="0 0 16 16">
+                                        <path
+                                            d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5" />
+                                        <path
+                                            d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z" />
+                                    </svg>
+                                    <p style="color: rgb(129, 126, 126);">45ダウンロード</p>
+                                </div>
+                                <div class="btn game__simulation--btn">
+                                    <button class="button" type="button">詳細</button>
+                                    <p class="text__explain">無料</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="game__outlast">
+                        <div>
+                            <img src="/img/new-game/Outlast v1.0 v2.0.0.2.png" alt="Outlast アイコン"
+                                style="width: 100%; height: 100%; border-radius: 10px;">
+                        </div>
+                        <div class="game__angrybird--content">
+                            <div class="btn game__btn">
+                                <button class="button game__button" type="button">アップルアーケード</button>
+                            </div>
+                            <div class="game__tilte">
+                                <h3><a href="#" class="text__tilte--link">Outlas v1.0 v2.0.0.2</a></h3>
+                            </div>
+                            <div class="game__text">
+                                <div class="download">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-download download__logo" viewBox="0 0 16 16">
+                                        <path
+                                            d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5" />
+                                        <path
+                                            d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z" />
+                                    </svg>
+                                    <p style="color: rgb(129, 126, 126);">45ダウンロード</p>
+                                </div>
+                                <div class="btn game__outlast--btn">
+                                    <button class="button " type="button">詳細</button>
+                                    <p class="text__explain">無料</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="content__update" style="padding: 10px 20px;">
+                <h2>人気ゲーム</h2>
+                <p><a href="#" style="text-decoration: none; color: #5467e7; font-size:large;">すべて</a></p>
+            </div>
+            <div class="niceGame">
+                <div class="farm">
+                    <div class="iconplay__farm">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor"
+                            class="bi bi-play-circle iconplay__logo" viewBox="0 0 16 16">
+                            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                            <path
+                                d="M6.271 5.055a.5.5 0 0 1 .52.038l3.5 2.5a.5.5 0 0 1 0 .814l-3.5 2.5A.5.5 0 0 1 6 10.5v-5a.5.5 0 0 1 .271-.445" />
+                        </svg>
+                    </div>
+                    <div class="btn game__btn">
+                        <button class="button game__button" type="button">シミュレーション</button>
+                    </div>
+                    <div class="game__tilte">
+                        <h4><a href="#" class="text__tilte--link">Farm together v1.0</a></h4>
+                    </div>
+                    <div class="release">
+                        <p style="font-size: smaller;">リリース日: 2021/08/13</p>
+                    </div>
+                </div>
+                <div class="pacman">
+                    <div class="iconplay__pacman">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor"
+                            class="bi bi-play-circle iconplay__logo" viewBox="0 0 16 16">
+                            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                            <path
+                                d="M6.271 5.055a.5.5 0 0 1 .52.038l3.5 2.5a.5.5 0 0 1 0 .814l-3.5 2.5A.5.5 0 0 1 6 10.5v-5a.5.5 0 0 1 .271-.445" />
+                        </svg>
+                    </div>
+                    <div class="btn game__btn">
+                        <button class="button game__button" type="button">アップルアーケード</button>
+                    </div>
+                    <div class="game__tilte">
+                        <h4><a href="#" class="text__tilte--link">PAC-MAN Party Royale v2.2.14</a></h4>
+                    </div>
+                    <div class="release">
+                        <p style="font-size: smaller;">リリース日: 2021/08/13</p>
+                    </div>
+                </div>
+                <div class="eurotruck">
+                    <div class="iconplay__eurotruck">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor"
+                            class="bi bi-play-circle iconplay__logo" viewBox="0 0 16 16">
+                            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                            <path
+                                d="M6.271 5.055a.5.5 0 0 1 .52.038l3.5 2.5a.5.5 0 0 1 0 .814l-3.5 2.5A.5.5 0 0 1 6 10.5v-5a.5.5 0 0 1 .271-.445" />
+                        </svg>
+                    </div>
+                    <div class="eurotruck__btn">
+                        <div class="btn game__btn indie">
+                            <button class="button game__button" type="button">インディー</button>
+                        </div>
+                        <div class="btn game__btn simulation">
+                            <button class="button game__button" type="button">シミュレーション</button>
+                        </div>
+                    </div>
+                    <div class="game__tilte">
+                        <h4><a href="#" class="text__tilte--link">Euro Truck Simulator 2 v1.38.1.0</a></h4>
+                    </div>
+                    <div class="release">
+                        <p style="font-size: smaller;">リリース日: 2021/08/13</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <svg class="footer__logo" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-c-circle"
+                viewBox="0 0 16 16">
+                <path
+                    d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.146 4.992c-1.212 0-1.927.92-1.927 2.502v1.06c0 1.571.703 2.462 1.927 2.462.979 0 1.641-.586 1.729-1.418h1.295v.093c-.1 1.448-1.354 2.467-3.03 2.467-2.091 0-3.269-1.336-3.269-3.603V7.482c0-2.261 1.201-3.638 3.27-3.638 1.681 0 2.935 1.054 3.029 2.572v.088H9.875c-.088-.879-.768-1.512-1.729-1.512Z" />
+            </svg>
+            <p>2022 Powered by <a class="authorfacebook" href="https://www.facebook.com/thien.duc.1310/">tienpndev.</a>
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>
